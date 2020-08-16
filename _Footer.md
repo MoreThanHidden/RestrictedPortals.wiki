@@ -1,1 +1,1 @@
-[Custom Advancemen Datapacks](Custom-Advancement-Datapacks)
+[Custom Advancement Datapacks](Custom-Advancement-Datapacks)
