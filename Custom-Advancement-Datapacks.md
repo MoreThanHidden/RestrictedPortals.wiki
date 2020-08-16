@@ -1,7 +1,7 @@
 ## How to make advancement datapack
 
 1. Copy the Auto Generated Datapack from World\Datapacks\restrictedportals
-1. Edit the triggers as required, further on Triggers available here: https://minecraft.gamepedia.com/Advancement/JSON_format
+1. Edit the triggers as required, further details available here: https://minecraft.gamepedia.com/Advancement/JSON_format
 1. Save as a zDatapackName.zip (prefix with something after r to ensure it loads after the generated one).
 
 ### Example Data Pack:
